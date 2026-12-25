@@ -1,0 +1,9 @@
+venv/
+__pycache__/
+*.pyc
+.env
+bq-credentials.json
+*.json
+*.zip
+*.csv
+!data/raw/.gitkeep
